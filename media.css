@@ -1,0 +1,100 @@
+@media only screen and (min-width: 200px) and (max-width: 575px) {
+  header {
+    grid-template-columns: 30% 77%;
+  }
+  .headerLeft > i {
+    font-size: 21px;
+  }
+  .headerLeft {
+    margin-left: 10px;
+  }
+  .search input {
+    display: none;
+  }
+  .search i {
+    font-size: 17px;
+    padding: 2px;
+  }
+  .homeIcon i {
+    font-size: 12x;
+  }
+  .headerLeft .homeIcon {
+    height: 30px;
+    width: 30px;
+  }
+  .headerRight nav {
+    display: none;
+  }
+  .install {
+    gap: 5px;
+  }
+  .install h3 {
+    font-size: 16px;
+  }
+  .install h3 i {
+    font-size: 15px;
+    margin-right: 4px;
+  }
+
+  .headerRight > button {
+    padding: 8px 18px;
+    font-size: 13px;
+    margin-right: 17px;
+  }
+
+  .headerRight {
+    justify-content: end;
+  }
+  section {
+    grid-template-columns: 52% auto;
+    display: grid;
+  }
+  .lowerBox {
+    margin-top: 16px;
+    margin-left: 0px;
+    padding: 10px;
+    /* border: 1px solid #ccc; */
+    position: absolute;
+  }
+  .lowerBox ul {
+    gap: 10px;
+    padding: 5px;
+    flex-wrap: wrap;
+  }
+  .heading h2 {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+  }
+  .heading h2 span {
+    font-size: 12px;
+  }
+
+  figure {
+    width: 150px;
+    min-width: 100px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(40, 39, 39);
+  }
+
+  figure h2 {
+    font-size: 15px;
+  }
+  figure p {
+    font-size: 12px;
+  }
+  .lowerRow {
+    grid-template-columns: 100%;
+    gap: 23px;
+  }
+
+  .footer{
+    flex-direction: column;
+  }
+
+  .paragraph h2 {
+ padding: 10px 14px;
+}
+
+}
